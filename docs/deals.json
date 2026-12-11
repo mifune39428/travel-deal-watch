@@ -144,19 +144,37 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14WFQyLXpQMGRKUVJ1elRmRk5td3d6TmtpSFA0eTd6Njg1UUtXZEVSUm1sM05aUExLM2hSZXgyOHBQNE9zNzZYaEFQMFBxYV96NmFXMnhoeVJJOThWWUFLcjBvQTRIaU0?oc=5"
   },
   {
-   "also": [],
+   "also": [
+    "Ameba News [アメーバニュース]"
+   ],
    "ends": null,
-   "home": true,
+   "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-06",
+   "published": "2026-12-10",
    "score": 72,
-   "service": "",
-   "size": "",
-   "source": "Dellows News",
+   "service": "楽天トラベル",
+   "size": "最大35%OFF",
+   "source": "旅とおでかけ 鉄道チャンネル",
    "starts": null,
-   "title": "休暇村乳頭温泉郷、秋田県の得旅キャンペーン対象宿泊プランを期日限定で販売へ",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE93ckZmUjViZzdBVnlHRVBOa3BLWTBjYU5CRVZvM19SVnJlNEFPRDJtVWhDZmh0NzJndC1qbk9pbEpEWmVhcEE?oc=5"
+   "title": "楽天トラベル「スーパーSALE」12/28まで！国内ホテル最大35%オフ、航空券やJR新幹線＋宿「楽パック」は最大3万円クーポン！年末年始や春休みの旅行予約に",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12Ny1nV3pFRjVPSENVWGdfRU9UaGZkbENyaXhpdUdNVkowMGhSbjRBR3NDR05CQ0ZaMU9JWmJpcVpuM21IQUxSc09va2w?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2026/12/rakuten_15.jpg",
+   "kind": "宿",
+   "nationwide": true,
+   "published": "2026-12-11",
+   "score": 72,
+   "service": "楽天トラベル",
+   "size": "",
+   "source": "TRAICY",
+   "starts": null,
+   "title": "楽天トラベル、国内宿泊でポイント最大15倍 「得旅キャンペーン」開催",
+   "url": "https://www.traicy.com/posts/20261211395620/"
   },
   {
    "also": [],
@@ -197,11 +215,11 @@
    "published": "2026-12-01",
    "score": 67,
    "service": "",
-   "size": "最大12,000円",
+   "size": "半額級",
    "source": "トラベラーズナビ",
-   "starts": null,
-   "title": "秋田県得旅キャンペーン、第2弾予約開始！1人宿泊最大12,000円割引クーポン配布の旅行支援",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNW1pMURfNGpyV0FJU254ZVRmbG5oOGEtemI1dy1SbC1aQ3VBdEJyLXNMdS1aalFTSDlrR0M5WFhJU0Z1Tm9FaXlEelBNQXJrQ2J2T1pPSENnQQ?oc=5"
+   "starts": "2026-12-01",
+   "title": "岩手県の旅行支援「おでんせ！いわて旅割キャンペーン」12月1日から第3弾、宿泊最大半額クーポン",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ci1WbXUxOU9mM0V0MHktOHozTWdlNDRNVS1yM044WXBPOVRTX2pUN2NZQTlKVUlqbURLRUUxd2lULVBWZ1lTMk5Ya3oyTzhNbUFDQmROd3g4T3c?oc=5"
   },
   {
    "also": [],
@@ -212,11 +230,11 @@
    "published": "2026-12-01",
    "score": 67,
    "service": "",
-   "size": "半額級",
+   "size": "最大12,000円",
    "source": "トラベラーズナビ",
-   "starts": "2026-12-01",
-   "title": "岩手県の旅行支援「おでんせ！いわて旅割キャンペーン」12月1日から第3弾、宿泊最大半額クーポン",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ci1WbXUxOU9mM0V0MHktOHozTWdlNDRNVS1yM044WXBPOVRTX2pUN2NZQTlKVUlqbURLRUUxd2lULVBWZ1lTMk5Ya3oyTzhNbUFDQmROd3g4T3c?oc=5"
+   "starts": null,
+   "title": "秋田県得旅キャンペーン、第2弾予約開始！1人宿泊最大12,000円割引クーポン配布の旅行支援",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNW1pMURfNGpyV0FJU254ZVRmbG5oOGEtemI1dy1SbC1aQ3VBdEJyLXNMdS1aalFTSDlrR0M5WFhJU0Z1Tm9FaXlEelBNQXJrQ2J2T1pPSENnQQ?oc=5"
   },
   {
    "also": [],
@@ -232,21 +250,6 @@
    "starts": null,
    "title": "今夜20時スタート「楽天トラベル スーパーSALE」。国内ホテルが最大35％オフ、温泉宿の半額プランも多数！",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZ1R3bG95NWFFa082SnRkTEtUQzczWG1qLUhPZUljeHBTWGJuQnZJQ2doYVRkVVp5WlBsUVgtM0N4YlVqdTBHbEdTM3VHdDFfMk1ubUVWYnBtbjZsa3pwcWR3MTZEZ3Vv?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-04",
-   "score": 67,
-   "service": "楽天トラベル",
-   "size": "最大35%OFF",
-   "source": "ポイ探ニュース",
-   "starts": null,
-   "title": "楽天トラベル スーパーSALE開始 国内ホテル最大35％OFF、海外旅行は最大6万円引き",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvQW5pMkR3cjJNczVtY3J0RjdKeHZEOEFiZWpqQXFvNjZMdUVkTnR5OGZpSERGVkhLamxIc0haMmUtSVp6djFrY0ZKMzNiZw?oc=5"
   },
   {
    "also": [],
@@ -314,14 +317,29 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-10",
+   "published": "2026-12-08",
    "score": 67,
    "service": "楽天トラベル",
-   "size": "最大35%OFF",
-   "source": "旅とおでかけ 鉄道チャンネル",
+   "size": "最大2万円",
+   "source": "トラベラーズナビ",
    "starts": null,
-   "title": "楽天トラベル「スーパーSALE」12/28まで！国内ホテル最大35%オフ、航空券やJR新幹線＋宿「楽パック」は最大3万円クーポン！年末年始や春休みの旅行予約に",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12Ny1nV3pFRjVPSENVWGdfRU9UaGZkbENyaXhpdUdNVkowMGhSbjRBR3NDR05CQ0ZaMU9JWmJpcVpuM21IQUxSc09va2w?oc=5"
+   "title": "「冬の村上お得旅キャンペーン」新潟県村上市の宿泊が最大2万円割引、じゃらん・楽天トラベルの予約方法",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LZXRoakR6Q1ZmZ1FSajVWc19PQnBCcHU4Wk5EQzZ1alQyQjhCUVhLNDNWVHhFLTVSTE1yYjI0UzFCU290ZWtLWmF3SFI5d2RGQlZaNGFCUGRXSldM?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": true,
+   "published": "2026-12-09",
+   "score": 67,
+   "service": "",
+   "size": "",
+   "source": "るるぶWeb",
+   "starts": null,
+   "title": "全国自治体のお得な旅行クーポン・宿泊割引やふっこう割の最新情報！（12/9更新）",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0OWtEeEpQd2RndWxfWFctV1lHWVhXaFNrVEI0dDRXbHVkV25ZTVFmTl83LVV5QzV2U0x6R1FuX3hhak15ak9nOXpIa25BUEZs?oc=5"
   },
   {
    "also": [],
@@ -369,27 +387,24 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9raVE0SVhSLVFXdzlhZ3dPR1dDRTdvNmhDYnV2QnFkb2EtN2hKQkRJdnhzTmNENmR2UjV4Sy1NUDV5NUZIS1g4clN1Q19LV3U3bWdva3pnYWR5UGpHYm03eDE2bmR0UGxTSjAxOVB0SQ?oc=5"
   },
   {
-   "also": [
-    "TRAICY（トライシー）",
-    "ライブドアニュース"
-   ],
+   "also": [],
    "ends": null,
    "home": false,
-   "image": "https://www.traicy.com/wp-content/uploads/2026/10/nta_kyusyufukkou.jpg",
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-09",
-   "score": 62,
-   "service": "日本旅行",
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-12-11",
+   "score": 63,
+   "service": "",
    "size": "",
-   "source": "TRAICY",
+   "source": "DXマガジン",
    "starts": null,
-   "title": "日本旅行、「九州ふっこう応援割」を12月9日午後2時販売開始 熊本県第2弾対象",
-   "url": "https://www.traicy.com/posts/20261209395725/"
+   "title": "飛行機代を少しでも安く抑えたい人は必見！ANAの国内線タイムセールで2027年の旅行をお得に予約するには？",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtQnVLTHVVYUFxbUtOaFItVlVYdGlvcHF3enM4eTYtM25ENHBReGM1S2JZNngyanNCUE5MSXFPV0ZkTFZCUlVxSFhn?oc=5"
   },
   {
    "also": [
     "TRAICY（トライシー）",
+    "千葉テレビ放送株式会社",
     "ライブドアニュース"
    ],
    "ends": null,
@@ -533,13 +548,44 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-08",
+   "published": "2026-12-09",
+   "score": 57,
+   "service": "日本旅行",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "日本旅行の九州ふっこう応援割まとめ、12月9日熊本第2弾予約開始｜予約方法・予約開始日",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X2paUHlrZVpXTGdOb3UzaDhIWXBYRzFPdmVJY1hfc29VMmt0aWxLVjhNZW1XYWRYYk9fdEtzbUl0LVAteXcyMUg2MWFVX1VXLUtPSXlkRWh4QjA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2026/09/jalan_kumamoto.jpg",
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-11",
+   "score": 57,
+   "service": "じゃらん",
+   "size": "",
+   "source": "TRAICY",
+   "starts": null,
+   "title": "じゃらんnet、「九州ふっこう応援割」を12月11日午前10時～正午ごろ再販売開始 長崎・佐賀県対象",
+   "url": "https://www.traicy.com/posts/20261211395879/"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-11",
    "score": 57,
    "service": "楽天トラベル",
    "size": "",
    "source": "トラベラーズナビ",
    "starts": null,
-   "title": "楽天トラベルの九州ふっこう応援割、12月9日宮崎県の予約再開！クーポン・セール併用割引まとめ",
+   "title": "楽天トラベルの九州ふっこう応援割、12月14日熊本県第2弾予約開始！クーポン・セール併用割引まとめ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rX05wWTlXZnNvTVFpYTFXZzdyTENUUEFCVnhMQU9lT2V4bWlhWlB6djh5MjNQcGg2VlFESnN4Y2pHRm1IbWVhXzZ0ZmtHUjEzTEQ4NVBUYkpyUFQxSkJTOUtsRllNZw?oc=5"
   },
   {
@@ -548,7 +594,7 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-10",
+   "published": "2026-12-11",
    "score": 57,
    "service": "じゃらん",
    "size": "",
@@ -703,10 +749,10 @@
    "score": 52,
    "service": "",
    "size": "",
-   "source": "トラベラーズナビ",
+   "source": "トラベル Watch",
    "starts": null,
-   "title": "「ふくおか平日おトク旅」福岡県宿泊最大2割引クーポン配布の旅行支援",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwZ2QwVjBhNHpYbEhyQUNPTktuTWlRbGJWZVhsY3RjbjlYbXo5Q1o0c1JXNGxEUW9iTjVLdUc1Rnh5elFYVG1LM2lsVlM5cE9fRkFXQllnUTVzM3NN?oc=5"
+   "title": "大江戸温泉物語Premium 箕面観光ホテル、1泊2食バイキングが特価1万9000円～。パノラマ露天風呂や万博“ミライ人間洗濯機”も楽しめる",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNMXNjZUliVEw4QzdhdEZlZWw2T1pPai1jRHM1cGZRbF96QjEweV95Q3RydVNxMWNweW1QTUF5UnBLdGRqWTh4aFV5N0lCSlVhR2FVRU02WEJsdHZoYTFoYnNHSEFqdTlQ?oc=5"
   },
   {
    "also": [],
@@ -850,6 +896,21 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
+   "published": "2026-12-09",
+   "score": 52,
+   "service": "",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "ブラックフライデー旅行セール2026まとめ！予約サイト・航空券・ホテル・ツアーの割引情報満載",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNFhZSE5QQXdPUndHLU1JLTJ5MlJTalNVTGFtaWdPTUUyV0JITUdhczlIQzR3SDFkTDlUQzY1V2dMNnhzQmpNRGl1Q21XWFJOUzM2YXV1N0k?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
    "published": "2026-12-11",
    "score": 52,
    "service": "",
@@ -858,22 +919,6 @@
    "starts": null,
    "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "image": "https://airstair.jp/images/2023/10/shutterstock_1883007199.webp",
-   "kind": "航空券",
-   "nationwide": false,
-   "published": "2026-12-08",
-   "score": 48,
-   "service": "",
-   "size": "",
-   "source": "airstair",
-   "starts": null,
-   "title": "【2026】ジェットスターセール完全ガイド｜次回いつ？買い方・頻度を解説",
-   "url": "https://airstair.jp/jetstar-sale/"
   },
   {
    "also": [],
@@ -921,6 +966,54 @@
    "starts": null,
    "title": "【2026】ANAタイムセール 次回いつ？早見表や運賃・買い方・年何回",
    "url": "https://airstair.jp/ana-timesale/"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2026/12/DSC_5312.jpeg",
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-11",
+   "score": 48,
+   "service": "",
+   "size": "",
+   "source": "TRAICY",
+   "starts": null,
+   "title": "ジェットスター・ジャパン、台湾4路線でセール開催 片道7,990円から",
+   "url": "https://www.traicy.com/posts/20261211395877/"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://airstair.jp/images/2023/10/shutterstock_1883007199.webp",
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-11",
+   "score": 48,
+   "service": "",
+   "size": "",
+   "source": "airstair",
+   "starts": null,
+   "title": "【2026】ジェットスターセール完全ガイド｜次回いつ？買い方・頻度を解説",
+   "url": "https://airstair.jp/jetstar-sale/"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://airstair.jp/images/2024/02/shutterstock_2024792195.webp",
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-11",
+   "score": 48,
+   "service": "",
+   "size": "",
+   "source": "airstair",
+   "starts": null,
+   "title": "【2026】スターフライヤーセール完全ガイド｜次回いつ？予約方法・お得な活用術",
+   "url": "https://airstair.jp/starflyer-sale/"
   },
   {
    "also": [],
@@ -1247,10 +1340,25 @@
    "score": 42,
    "service": "",
    "size": "",
-   "source": "PR TIMES",
+   "source": "ニコニコニュース",
    "starts": null,
-   "title": "秋田県「得旅キャンペーン」第2弾を記念した特別企画～当ホテルだけの、県産ブランド牛2種を贅沢に食べ比べ！～「鉄板焼きペアコース付き宿泊プラン」を販売中 | ANAクラウンプラザホテル秋田のプレスリリース",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90d013UmNkcXdHN1pGN2QtMXQ5UW9FMnhOSk5kMEEyYnpkNlVudkozaU95SVZNNUc2WGJkbkNWSS1US1lmaFN1cWtKYkhVV0lvVDZtbjlDNUlUVnd2aTlGVURGMTV1UmdkWFE?oc=5"
+   "title": "秋田県「得旅キャンペーン」第2弾を記念した特別企画～当ホテルだけの、県産ブランド牛2種を贅沢に食べ比べ！～「鉄板焼きペ",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SEUzakdMbEpnZWhqYkNla29lZkZSaGsydmwtNzJFdHVuYmI5TkRXSm5MX25IN0pramoxaF8zeWdFVDAwa2d2OEg2RTVjT3NvM2djSQ?oc=5"
+  },
+  {
+   "also": [],
+   "ends": "2027-02-27",
+   "home": true,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-11-25",
+   "score": 42,
+   "service": "",
+   "size": "",
+   "source": "遊都総研",
+   "starts": null,
+   "title": "【ＰＲ記事】 ANAクラウンプラザホテル秋田、秋田県「得旅キャンペーン」第2弾に合わせ、県産ブランド牛2種食べ比べプランなどオリジナル宿泊プランを2027年2月27日まで提供 秋田県秋田市",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSTRBdjFsdzBEaTMybERoOWhMTm1oSm9HSjdRVFNGYXoyelZLSjllV0c1eGdFZUpEenU3a3ljUGFSTlpvZ1VjbnVmczg5LXVwQWFXOTNsRzBRU2MxNVE?oc=5"
   },
   {
    "also": [
@@ -1270,21 +1378,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsaDdJeVcxZlV4Wm5mQWtfU3paSml4aFV3bGRBWXhJS2JGam1KUTZhZ2JtbnZKZjhITENDdndxYjZwREVnY0xYOFFxb1RDd2RBRmtXX0pFRF9qUQ?oc=5"
   },
   {
-   "also": [],
-   "ends": "2027-02-27",
-   "home": true,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-11-25",
-   "score": 42,
-   "service": "",
-   "size": "",
-   "source": "遊都総研",
-   "starts": null,
-   "title": "【ＰＲ記事】 ANAクラウンプラザホテル秋田、秋田県「得旅キャンペーン」第2弾に合わせ、県産ブランド牛2種食べ比べプランなどオリジナル宿泊プランを2027年2月27日まで提供 秋田県秋田市",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSTRBdjFsdzBEaTMybERoOWhMTm1oSm9HSjdRVFNGYXoyelZLSjllV0c1eGdFZUpEenU3a3ljUGFSTlpvZ1VjbnVmczg5LXVwQWFXOTNsRzBRU2MxNVE?oc=5"
-  },
-  {
    "also": [
     "千葉テレビ放送株式会社"
    ],
@@ -1300,21 +1393,6 @@
    "starts": null,
    "title": "じゃらんnet、「じゃらんクーポンフェス」開催 最大2万円クーポン配布",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yX212UUtDZ0U1aDI5bk1OLUxyQ2RlVVVERXczbWluSFJDbmNHQTN1ckpGekNyRWo3VVVETVJfSzJUUVFmdkRVUkZ0Snh4ZFZDdnB3Y0R6Zw?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-01",
-   "score": 42,
-   "service": "日本旅行",
-   "size": "",
-   "source": "トラベラーズナビ",
-   "starts": null,
-   "title": "日本旅行の九州ふっこう応援割まとめ、12月1日予約再開｜予約方法・予約開始日",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X2paUHlrZVpXTGdOb3UzaDhIWXBYRzFPdmVJY1hfc29VMmt0aWxLVjhNZW1XYWRYYk9fdEtzbUl0LVAteXcyMUg2MWFVX1VXLUtPSXlkRWh4QjA?oc=5"
   },
   {
    "also": [],
@@ -1731,14 +1809,14 @@
    "home": false,
    "kind": "航空券",
    "nationwide": true,
-   "published": "2026-09-01",
+   "published": "2026-10-02",
    "score": 33,
    "service": "JAL",
    "size": "",
    "source": "TRAICY（トライシー）",
    "starts": null,
-   "title": "JAL、国内線でタイムセール 12月搭乗分対象、JMB会員先行予約も",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ubjh4R0Q5TTNKaEFqVDg1S182TjNjVkgxQm5UdU9iQkdINGRraGdqdS1tZVFVWEpwOVladXQyUVFLczd6WFl3ZmdCZFgxM0xvd1lpOFlfbw?oc=5"
+   "title": "JAL、国内線でタイムセール 12月〜1月搭乗分対象、JMB会員先行予約も",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jd2ZsWXdBNE1MTXNxNExzNk1POHFJQ2RZWGhrWG5XZWJ1MEpqdnB2VVBENFFZOWpodVNyc3hsYjNxU001eDV0T3BjTThWdHVWNlpxZTVpYw?oc=5"
   },
   {
    "also": [
@@ -2039,6 +2117,21 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZcTlXZGpRRERWVEt6NTJOUWtDZkVqM2tHZGo4alRrUF9PY3JBSWQ3TzFVSFJkTjg3NXBWZ3lvN0VkS0RialpZdHl2Ti1QZE9TMUJ2VTFMZHdjNFA4cVRQVm9WV2xUMDc3?oc=5"
   },
   {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-09-08",
+   "score": 28,
+   "service": "JAL",
+   "size": "",
+   "source": "デジカメ Watch",
+   "starts": null,
+   "title": "キャンペーン：JAL、12月搭乗分の「国内線タイムセール」 羽田〜伊丹が片道9,460円から。JMB会員向けの先行販売も開催",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qOFdkRGxBR2c4SGVMcUN4WW5HOXVFRmpndlZxX2h3eFdsN3RRYm04YWR2MXhpUHl5c0RIaXBRWFM1UW5saE1namRINkNFYVRxb1FFQTlwMGJvWlBiVnZ5SnNkRDhRbEVIUUJSUjJUNA?oc=5"
+  },
+  {
    "also": [
     "Excite エキサイト"
    ],
@@ -2120,7 +2213,8 @@
   },
   {
    "also": [
-    "TRAICY（トライシー）"
+    "TRAICY（トライシー）",
+    "千葉テレビ放送株式会社"
    ],
    "ends": null,
    "home": false,
@@ -2951,6 +3045,21 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
+   "published": "2026-11-18",
+   "score": 27,
+   "service": "JTB",
+   "size": "",
+   "source": "ライブドアニュース",
+   "starts": null,
+   "title": "JTB、「ブラックフライデー2026」開催 ツアーで特別価格、クーポン配布など (2026年11月18日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NR2hQMUVjRmxjdEYwaDJkLU1ib1JtWWFKYmZ1VTA3Y0Z2dUVMOG0taEF4eng2VGtDMWdnbllZVmVXb1dlWXlKWllqcU1QZHZ4SFY4bzZNMHFpX2VsZ3c?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
    "published": "2026-11-23",
    "score": 27,
    "service": "じゃらん",
@@ -2959,6 +3068,36 @@
    "starts": null,
    "title": "【ひなタビ予約ガイド】11月24日10時開始！楽天・じゃらん・ホテル直予約の違いと失敗しないクーポン取得方法｜ほんみや宮崎",
    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOOEF1VzQzSnozRWVaenJxU0JDdTF5bXpRQXoyc2Q1NFA0MFZIQndvSkF2LUhiaWtmNGN5OU9EdGVHSTlheWUtbTM2UzR5QksyZnNaQnI3YjNRa3Q5dk5VaTJURy01dXJLR3pEejQtdy1UQjUzZ3psd0hOY19CMlR2WXIxdHZZcll1aFZNUjZ6VkxPaFZvVlpXTjBxS0JxcXE2T1lsS1cwZlpWSjdPTF9MQ1pvWnFpZXhDLTdJXzMySjhFR1RzWnBfdHRNN3QybnpCdklCaVoyTTlJdElJczExb1NVSlBFNVhkTVBrMmVxM0ZOdVlQS3lwNDhNaWRYN2FJeURlWWp2QjVLNm9nTUdpTXA2b3VaQ1Azdmd5UzVQX3Fkd0NYQ0ROd2hqREc1aHhTNkJ1cjRBRmhCcWp1SHBQemVEZjRoSG44Mmp1b0FUdGdrUi0yTkFLeA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-08-26",
+   "score": 23,
+   "service": "",
+   "size": "",
+   "source": "ほんみや宮崎",
+   "starts": null,
+   "title": "【宮崎8月26日】ANA国内線タイムセール開始！伊丹9,350円〜・那覇11,000円〜・羽田11,330円〜｜ほんみや宮崎",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSk9yS3FISDlUWVpaczNxeVlsei1IMWxBa2hzNkZlNjRyMUVuRWhHRkk0ZGdwNHZnb0xIVWVhQndCUTMyUTBCR2tRaF8zSWl5Y01zV1lUaDZEMzFlZFNJNVNFcmhPamtGd2tIMy1sVmZldFNmY2lRWUx0V19uY3R2Q1M1Z0NldTA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-08-26",
+   "score": 23,
+   "service": "",
+   "size": "",
+   "source": "sky-budget スカイバジェット",
+   "starts": null,
+   "title": "Peach、国内線と国際線を対象に片道を3,000円からのセールを本日8月26日12時より開催",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nWjlVXzVTN2dpYjcxSmZQMWZjTUxVbE1Yb19BRk94RGNIeVlPZkZwRXM3LXdfMF9zY21mUXk3cEdPcHBCNGdmcVVBUkhBbjhDMWYyS0hqQmFfSl9QTlRvS19YYnk3dw?oc=5"
   },
   {
    "also": [],
@@ -3026,6 +3165,21 @@
    "home": false,
    "kind": "航空券",
    "nationwide": true,
+   "published": "2026-09-10",
+   "score": 23,
+   "service": "",
+   "size": "",
+   "source": "sky-budget スカイバジェット",
+   "starts": null,
+   "title": "ジェットスタージャパン、国内線を対象に片道3,990円からのセールを9月11日12時から開催",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUzFGbV9XaDBjQUR4WHh1ZHpMWXhueVpRNUdCWnNhUjJiT0EwU0tpLUZ5QjNHWkhHczVaREQ3dTN0d1BEUlVDSXd4akl6bHh3WEZoSHg1aXlLNGpDenhBbVJyYmtQaDNWTXN5Qmdn?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
    "published": "2026-10-02",
    "score": 23,
    "service": "",
@@ -3041,14 +3195,14 @@
    "home": false,
    "kind": "航空券",
    "nationwide": true,
-   "published": "2026-10-16",
+   "published": "2026-10-09",
    "score": 23,
    "service": "",
    "size": "",
-   "source": "au Webポータル",
+   "source": "ほんみや宮崎",
    "starts": null,
-   "title": "ANA国内線タイムセール10/16開催。12～3月搭乗分。羽田～九州1万1,000円～",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10bzN1QmdqMzA4d3VNN1QzZWFCOXI2LVlzb28yTjM3b2o3a21zWVBfeWZRM3dXWEZtUkJoMy1wVHdWd0xkOWRUa3M3SlkzLXZQYmhXWC1QR1MxVVVJOFFoNXJFZHNJYjRTRzdnS2l3?oc=5"
+   "title": "【一般販売は今日だけ！】JAL国内線タイムセール10月7日限定｜年末年始も対象",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0V3UDh0U21NNHVDdWZnZU50X2NHWXFjM3JMcHVDRVZyT2VtY2ZjVlVQQVRZWENTWXJ5QzFfWTF1bndwSkRsdE12ZUtBYng4T1RTc3QtX1A0OW5LblhrUWNjdEc3cGd2UERERnlQeUI1dG9VczVIbmpBMDZpaEtSZ1ZHbVZ1VVZJMzV6VEZn?oc=5"
   },
   {
    "also": [],
@@ -3129,7 +3283,7 @@
   },
   {
    "also": [
-    "千葉テレビ放送"
+    "千葉テレビ放送株式会社"
    ],
    "ends": null,
    "home": false,
@@ -3175,23 +3329,6 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZ25CZVZySTB0b1duNlBXaFZDTGdIdjBHS3l5UDFyZExlQzV3ZDlFX0VBTGFxQkFfLV9SX2FiQkJkN0t3My1ubHhJc1pqXzRadW1LUUs5OGpEdGtrQzZr?oc=5"
   },
   {
-   "also": [
-    "Infoseek"
-   ],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-10-02",
-   "score": 22,
-   "service": "じゃらん",
-   "size": "",
-   "source": "AppBank",
-   "starts": "2026-10-01",
-   "title": "さとふる、旅行に使えるお礼品「じゃらんふるさと納税クーポン」を10月1日開始！ 565自治体が対象",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94bnhPckdScVpURm10OWJrdnFYbXhmU2Q0aFVZbWx1U2pST2pZZWFBaEZKNDdVazlXdUdKOGVfaHFmMmJpc2lyYmphMTlMRWlDRUxMZjdmMlRrRFZjNmZfdmJ2QndDQVo3eWc?oc=5"
-  },
-  {
    "also": [],
    "ends": null,
    "home": false,
@@ -3205,6 +3342,23 @@
    "starts": null,
    "title": "実質最大半額「しものせき宿泊応援キャンペーン」下関の宿泊割引＋おトクーポンを進呈する旅行支援",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFdS1qcHRieHhidkZRZFFLSVRRYTRSLW5pTjhsMWpvWE1xbUVQLW9yRWVDOTZxaUVaQkFYR1pic1NiZW82VzlYMkxSQ1BwNWExeUJ3enZ1RQ?oc=5"
+  },
+  {
+   "also": [
+    "ライブドアニュース"
+   ],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-10-06",
+   "score": 22,
+   "service": "日本旅行",
+   "size": "",
+   "source": "TRAICY（トライシー）",
+   "starts": null,
+   "title": "日本旅行、「九州ふっこう応援割」を10月6日午後2時販売開始 熊本県対象",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBobUN3ZC1kSGo1Yk9jeXZYNEFsQ1NUM0ZNeTlsR1ZBRm51SHo0UGg4TDJieDlCOWFjU2l6dXZMWWNUclNNOGdtcEpLdHdCSVJwN2ZUSjN5UQ?oc=5"
   },
   {
    "also": [
@@ -3433,14 +3587,14 @@
    "home": false,
    "kind": "鉄道・バス",
    "nationwide": false,
-   "published": "2026-09-27",
+   "published": "2026-09-14",
    "score": 21,
    "service": "JR東日本",
    "size": "50%OFF",
-   "source": "Infoseek",
+   "source": "トラベル Watch",
    "starts": null,
-   "title": "【JR東日本】新幹線が「期間限定50％オフ」に!?“東京－新函館北斗”なら「2万4000円→1万1990円」に…ただし平日しか使えない？「トクだ値スペシャル28」の割引額・利用条件とは",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sckt2VmFqX2dWMEZwNzl6eVdEcndzUWI3RjAyWE5la09td2RITTk3UVY0c0Z1bkM0cFgwTWVHZF93RkNwODFqTS1YUkJXMW5NMnlNYUlYQlNpY1pTdm1EQklZUF9JZi1FLVE?oc=5"
+   "title": "はやぶさ50％オフの新幹線eチケット「トクだ値スペシャル28」本日から発売。平日乗車分、えきねっと限定",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fel92aVc2WnZYa1N1aTBlSEktbUE4SmJpR3A5TzNEQmhmQi1yblhqN2RZblhSMEoxQXE4WlZvRGpJcWNxXzhiNXhjWnVaS0FmSy1kY3pyaXBuODA5dmJwLUVkNmx5aFBM?oc=5"
   },
   {
    "also": [],
@@ -3576,22 +3730,6 @@
    "starts": null,
    "title": "【2026年11月】IBEXタイムセール次回いつ？I-セール12路線の運賃と販売期間",
    "url": "https://airstair.jp/ibex-sale/"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "image": "https://airstair.jp/images/2024/02/shutterstock_2024792195.webp",
-   "kind": "航空券",
-   "nationwide": false,
-   "published": "2026-11-20",
-   "score": 18,
-   "service": "",
-   "size": "",
-   "source": "airstair",
-   "starts": null,
-   "title": "【2026】スターフライヤーセール完全ガイド｜次回いつ？予約方法・お得な活用術",
-   "url": "https://airstair.jp/starflyer-sale/"
   },
   {
    "also": [],
@@ -3749,21 +3887,6 @@
    "starts": "2026-09-01",
    "title": "【Yahoo!トラベル】人気宿泊施設＋航空券プランがお得になる 秋から冬の旅行に向けた大型企画「ヤフーパック ウルトラセール」を9月1日から開催",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsVWFmdUJVMmlva3F0TVY0WFlSOXpDVTBsalgybU9JbF9QQVF6Z05xenRuLWQwYXNRVHpXZXF2OFBaVTU4UmkwbjVtOHhUM0xSZk53RDJla3U2YWtKaWw5WGFjVldzWFVNT1E?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-09-04",
-   "score": 17,
-   "service": "楽天トラベル",
-   "size": "",
-   "source": "CoRRiENTE",
-   "starts": null,
-   "title": "楽天スーパーSALEが9月4日〜11日まで開催。ショップ買いまわりでポイント最大11倍、楽天トラベルでも大型セール実施中",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGUGJWVDhTQWJZMEM2YU9oVXNSM1RKTVlRLUNOOVE3VXIzU1VwZ2dqYXRPTDJqandWdHdieDdGMFZILWJrWXNkRzY4RWU5MWtma2hzRHJpdDNrOEnSAWBBVV95cUxNRnpkTTUxaUQ1Y0hRZUlmN0NuYkpKYmxIVnZVaVNFQWsyMWFnLWZoOFVlYTVvZ1NaLTYzcWxYOVlqRmh6ZldFYlVPZmxKb2lDU0treXR1czUxRVFkQXFLSjc?oc=5"
   },
   {
    "also": [],
@@ -4073,6 +4196,21 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
+   "published": "2026-11-04",
+   "score": 17,
+   "service": "楽天トラベル",
+   "size": "",
+   "source": "Googleニュース",
+   "starts": null,
+   "title": "楽天トラベルのキャンセル・変更ガイド。キャンセル料、ポイントとクーポンの戻り方 - 日本最大級の民泊情報サイト MINPAKU.Biz",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50eVBjTkhRVERhSlZkTzVXR3dNWnlLZVdvVHZ1UktUMFB5UHc4Zi1ScTFsSGFxdngzODUwdVJhaVJQamRPc1BRYS1PaGh2eGYybV9rX2lqeHptMWJ0SXpNWVZ2VndXOUJyZzJTQVdiZy1Qd1pMZWtoRA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
    "published": "2026-11-05",
    "score": 17,
    "service": "楽天トラベル",
@@ -4096,6 +4234,21 @@
    "starts": null,
    "title": "【2026年11月】楽天トラベルのクーポン・キャンペーン情報まとめ！安い日・お得な日はいつ？",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rV0hjWXNncW9hQm8xaFAzTGFjX042ZTJvNTJzdThEWFQ4SXVCdDZmUkFTZXMwekRiNkM3Zmw3QUkzR094Vk5PNQ?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-11-09",
+   "score": 17,
+   "service": "じゃらん",
+   "size": "",
+   "source": "Infoseek",
+   "starts": null,
+   "title": "さとふる、「じゃらんふるさと納税クーポン」の寄付受け付け件数が開始約1か月で1万件を突破｜Infoseekニュース",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UenQ3VXZlbl9oTkNxVjdNMlNzQnZGejdKdXp3TWQ0Y1I1LXFXX2ljcE5Tek1maTVaN3R6aFMwM0dFX3Jta21hS2ZnNEVicnVBcnJvT2hYdVJULTNpcTJrclFORkhjcFpidjZ2SWNVRjJWUQ?oc=5"
   },
   {
    "also": [],
@@ -4489,8 +4642,10 @@
   "https://airstair.jp/yahoo-travel-timesale/",
   "https://airstair.jp/yahoo-travel/",
   "https://airstair.jp/year-end-new/",
-  "https://www.traicy.com/posts/20261209395725/",
-  "https://www.traicy.com/posts/20261210395803/"
+  "https://www.traicy.com/posts/20261210395803/",
+  "https://www.traicy.com/posts/20261211395620/",
+  "https://www.traicy.com/posts/20261211395877/",
+  "https://www.traicy.com/posts/20261211395879/"
  ],
  "running": [
   {
@@ -4595,11 +4750,11 @@
   }
  ],
  "stats": {
-  "articles": 1442,
-  "deals": 285,
+  "articles": 1444,
+  "deals": 295,
   "failed": 2,
   "fetched": 19,
-  "images": 28
+  "images": 30
  },
- "updated": "2026-12-11 06:53"
+ "updated": "2026-12-11 22:25"
 }
