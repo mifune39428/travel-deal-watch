@@ -111,24 +111,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54eXl6RG9EdUlEZm5jZm1PLXByUTdKMTRfQ1hqU0xCZlBxWkwtLWRFeDRLSXBRQ3EtOEJKUUlKSUFfX0pJaTYtcXM4SE56WDBVZW5KYTR0T0NwR3M?oc=5"
   },
   {
-   "also": [
-    "TRAICY（トライシー）"
-   ],
-   "ends": null,
-   "home": false,
-   "image": "https://www.traicy.com/wp-content/uploads/2026/12/rakuten_offer.jpg",
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-17",
-   "score": 72,
-   "service": "楽天トラベル",
-   "size": "最大30%OFF",
-   "source": "TRAICY",
-   "starts": null,
-   "title": "楽天トラベル、「最高級宿スペシャルオファー」 最大30％オフ",
-   "url": "https://www.traicy.com/posts/20261217396794/"
-  },
-  {
    "also": [],
    "ends": "2026-12-25",
    "home": false,
@@ -177,6 +159,40 @@
    "starts": null,
    "title": "JAL、ラウンジクーポンを国内線・国際線で共通化 同行者も1人1枚必要に",
    "url": "https://www.traicy.com/posts/20261217397229/"
+  },
+  {
+   "also": [],
+   "ends": "2026-12-25",
+   "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2026/12/20261211_jal_jal_hero_pc_1216.jpg",
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-18",
+   "score": 68,
+   "service": "",
+   "size": "10%OFF",
+   "source": "TRAICY",
+   "starts": null,
+   "title": "楽天リーベイツ、JALマイレージバンク新規入会と航空券購入で10％還元 12月25日まで",
+   "url": "https://www.traicy.com/posts/20261218396213/"
+  },
+  {
+   "also": [
+    "sky-budget スカイバジェット"
+   ],
+   "ends": null,
+   "home": false,
+   "image": "https://sky-budget.com/wp-content/uploads/2026/11/IMG_4905-scaled.jpg",
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-12-18",
+   "score": 68,
+   "service": "",
+   "size": "",
+   "source": "sky-budget",
+   "starts": null,
+   "title": "ジェットスター・ジャパン、国内線を対象に片道3,790円からのセールを12月18日12時から開催",
+   "url": "https://sky-budget.com/2026/12/18/jetstar-japan-sale-dec2026-2/"
   },
   {
    "also": [],
@@ -267,6 +283,21 @@
    "starts": null,
    "title": "【2026年最新】全国旅行支援 ・宿泊割引まとめ｜自治体の割引クーポン・キャンペーンをエリア別に解説",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OeUVNclZwRGJIV19BOS1HSklvQzNWcGFfVWVjcDktNGU5elhXNXZ4ekZ5TTZTZ0dMcGNuS25HVlpWSG1nVWwySTczU3FUY0J6TElMTmE1N1lzT3hpMHB4NzBKSlA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-17",
+   "score": 67,
+   "service": "楽天トラベル",
+   "size": "最大30%OFF",
+   "source": "TRAICY（トライシー）",
+   "starts": null,
+   "title": "楽天トラベル、「最高級宿スペシャルオファー」 最大30％オフ",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jOTZveEszSkFDZ3pFYi15bzBiRFFDckdMY1ZRYmhCOUl5NWoxcmxVZzJpSkJ3dERxZUlrTUFhMkItWF94SFZvSUlZdlBNaE5sSFFaQkFjWQ?oc=5"
   },
   {
    "also": [],
@@ -400,21 +431,6 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-11",
-   "score": 57,
-   "service": "ふるさと納税",
-   "size": "",
-   "source": "ライブドアニュース",
-   "starts": null,
-   "title": "旅行宿泊券や美容家電をおトクにゲット。ふるさと納税でトクする「最強活用術」4つ",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53VGNMYXBadmNkYWEyWXdTRlBLbE5PS0w3bVRELW9Ba2FvaVBLakFzcFhkQVZuZ0J1dW55M1lYbXBPb3VvQUpabEJwSV9LNG9ZS0E4djV0b0xGakYxRy1v?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
    "published": "2026-12-12",
    "score": 57,
    "service": "日本旅行",
@@ -443,21 +459,6 @@
    "also": [],
    "ends": null,
    "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-16",
-   "score": 57,
-   "service": "じゃらん",
-   "size": "",
-   "source": "トラベラーズナビ",
-   "starts": null,
-   "title": "じゃらんの九州ふっこう応援割、12月16日予約再開！クーポン・セール併用割引まとめ",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oN29TRThYNDA5T05iaHowYklzNHI1cEpTTGNVZ0xhWWNENGZ1NngtcjUxOHRhTEJCTThjNzdEQ3FITFYtbDMzN3hUMFBsdm1zSFlLUFRORjFsT2RLdnRfY0c1RQ?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
    "image": "https://www.traicy.com/wp-content/uploads/2026/09/jalan_kumamoto.jpg",
    "kind": "宿",
    "nationwide": false,
@@ -474,6 +475,22 @@
    "also": [],
    "ends": null,
    "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2026/12/159ddedda484f9feb1584641e3cc7d33.jpg",
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-18",
+   "score": 57,
+   "service": "JTB",
+   "size": "",
+   "source": "TRAICY",
+   "starts": "2026-12-17",
+   "title": "JTB、「歳末＆新春旅行キャンペーン」を12月17日開始 福引企画を展開",
+   "url": "https://www.traicy.com/posts/20261218396176/"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
    "kind": "宿",
    "nationwide": false,
    "published": "2026-12-18",
@@ -484,6 +501,21 @@
    "starts": null,
    "title": "楽天トラベルの九州ふっこう応援割、12月18日大分県予約再開！クーポン・セール併用割引まとめ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rX05wWTlXZnNvTVFpYTFXZzdyTENUUEFCVnhMQU9lT2V4bWlhWlB6djh5MjNQcGg2VlFESnN4Y2pHRm1IbWVhXzZ0ZmtHUjEzTEQ4NVBUYkpyUFQxSkJTOUtsRllNZw?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-18",
+   "score": 57,
+   "service": "じゃらん",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "じゃらんの九州ふっこう応援割、12月18日予約再開！クーポン・セール併用割引まとめ",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oN29TRThYNDA5T05iaHowYklzNHI1cEpTTGNVZ0xhWWNENGZ1NngtcjUxOHRhTEJCTThjNzdEQ3FITFYtbDMzN3hUMFBsdm1zSFlLUFRORjFsT2RLdnRfY0c1RQ?oc=5"
   },
   {
    "also": [
@@ -609,6 +641,21 @@
    "starts": null,
    "title": "今夜20時スタート「楽天トラベル スーパーSALE」。国内ホテルが最大35％オフ、温泉宿の半額プランも多数！",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZ1R3bG95NWFFa082SnRkTEtUQzczWG1qLUhPZUljeHBTWGJuQnZJQ2doYVRkVVp5WlBsUVgtM0N4YlVqdTBHbEdTM3VHdDFfMk1ubUVWYnBtbjZsa3pwcWR3MTZEZ3Vv?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-04",
+   "score": 52,
+   "service": "楽天トラベル",
+   "size": "最大35%OFF",
+   "source": "ポイ探ニュース",
+   "starts": null,
+   "title": "楽天トラベル スーパーSALE開始 国内ホテル最大35％OFF、海外旅行は最大6万円引き",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvQW5pMkR3cjJNczVtY3J0RjdKeHZEOEFiZWpqQXFvNjZMdUVkTnR5OGZpSERGVkhLamxIc0haMmUtSVp6djFrY0ZKMzNiZw?oc=5"
   },
   {
    "also": [],
@@ -757,8 +804,8 @@
    "size": "",
    "source": "トラベラーズナビ",
    "starts": null,
-   "title": "徳島県の宿泊割引クーポン・旅行支援情報まとめ｜あるでないで、徳島旅体験クーポンなど観光キャンペーン一覧",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iSUNkUnZCek42Z1NXRUhFX3pFY0VxWE02ck1pWjhXQnhvZHZuTkdlbWktRDlTNG9aSDIzSU04WWo3OGZTMUJWc0hFdE5jRmxhblVORmtNOVdKcWZ0V2NSRFVnOA?oc=5"
+   "title": "岐阜県の宿泊割引クーポン・旅行支援情報まとめ｜GoToトラベル、ぎふの旅など観光キャンペーン一覧",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OOHVCbXd2dmtwS0wtZnhMeVV3OEw2dk5tVVl2OXpfQ3BRLW92TWZRSHhMUVVHZFJXdHdvTzJuSE9yY1YxNE03YWpScFhFY0h3d19weA?oc=5"
   },
   {
    "also": [],
@@ -789,6 +836,21 @@
    "starts": null,
    "title": "鹿児島県の宿泊割引クーポン・旅行支援情報まとめ｜かごしま観光応援割や今こそ鹿児島の旅など旅行補助キャンペーン一覧",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00d0liZmZqNEgwSWpxUHh0aWJLSzhYLUg1ZWY3NkszTUJyUEJaVFNELW51Y3poY3RVbmxQdXFmVi1JYkUxZ0RiZTRCYmQ2VkdWUEdHcERMSQ?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-15",
+   "score": 52,
+   "service": "",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "徳島県の宿泊割引クーポン・旅行支援情報まとめ｜あるでないで、徳島旅体験クーポンなど観光キャンペーン一覧",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iSUNkUnZCek42Z1NXRUhFX3pFY0VxWE02ck1pWjhXQnhvZHZuTkdlbWktRDlTNG9aSDIzSU04WWo3OGZTMUJWc0hFdE5jRmxhblVORmtNOVdKcWZ0V2NSRFVnOA?oc=5"
   },
   {
    "also": [],
@@ -913,6 +975,22 @@
    "starts": null,
    "title": "ジェットスター、国内17路線でセール。12/18開始、3,790円～",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQOWw2dmRLU1c3T19kTVNEV0ZmQU5FN2xMOTM2SDh6cEV6bUlSc182S3lRUTJ4YlU0MGU5WEotMHY3Wm11d2FXbVpZcGx6bmFnSnU2OG1OSnRJZ3MyNmc?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "image": "https://www.traicy.com/wp-content/uploads/2025/12/DSC_4804.jpeg",
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-18",
+   "score": 48,
+   "service": "",
+   "size": "",
+   "source": "TRAICY",
+   "starts": null,
+   "title": "ジェットスター・ジャパン、国内17路線でセール開催 片道3,790円から",
+   "url": "https://www.traicy.com/posts/20261218397272/"
   },
   {
    "also": [],
@@ -1416,6 +1494,21 @@
    "also": [],
    "ends": null,
    "home": false,
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-07",
+   "score": 38,
+   "service": "ANA",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "ANA「九州ふっこう応援割まとめ」12月8日14時から熊本県第2弾の予約開始！トクたびマイルの九州路線拡充で支援",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wNzQzN1lTYzBnTkZPOGtzSGhnRnhtcF9aZmZjQTBibVlsLVlROEVweU5QaVFVaEVzbHduMExNeUdEUzEwM2R5S1FIOF9CU0xRRVJXTHpQZlowNlhFVnRvWExn?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
    "kind": "宿",
    "nationwide": true,
    "published": "2026-09-25",
@@ -1852,23 +1945,6 @@
    "home": false,
    "kind": "航空券",
    "nationwide": true,
-   "published": "2026-11-13",
-   "score": 33,
-   "service": "JAL",
-   "size": "",
-   "source": "TRAICY（トライシー）",
-   "starts": null,
-   "title": "JAL、国内線でブラックフライデータイムセール開催 羽田〜千歳線が11,000円など",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KVXhEQVhfQXZSeHJSVHQ3ZW5yRjg5VHNOMUQwbFlfSWtmMmhGamVzS19yQTJaaE8yM3p1TVRSQWZ0b09mU2ZteDlnR0pxV1JsWThlWVRCZw?oc=5"
-  },
-  {
-   "also": [
-    "千葉テレビ放送株式会社"
-   ],
-   "ends": null,
-   "home": false,
-   "kind": "航空券",
-   "nationwide": true,
    "published": "2026-11-16",
    "score": 33,
    "service": "JAL",
@@ -2190,6 +2266,21 @@
    "home": false,
    "kind": "航空券",
    "nationwide": true,
+   "published": "2026-09-27",
+   "score": 28,
+   "service": "ANA",
+   "size": "",
+   "source": "TRAICY（トライシー）",
+   "starts": null,
+   "title": "ANA、国内線特典航空券で減額マイルキャンペーン 12月〜1月搭乗分が2,900マイルから",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3Qk5jQ2c4SFdkSnl1TDQtSXhkR3F1TWNGbmpmYXBQTEFFMmt4UTloYWJsSGZwaXFEVkhIaTdDNDI0bDJVRU56LUVFcGNBdzhzUHEyNHJTdw?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
    "published": "2026-09-29",
    "score": 28,
    "service": "ANA",
@@ -2249,6 +2340,21 @@
    "starts": null,
    "title": "スプリング・ジャパン、国内線片道3111円のタイムセール。インスタで往復航空券プレゼントも",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WWlQN1c2c0JnN01EN2R3cUtKQk1zM2hvamlhOGp0cHdmNWc5QjdkMHYtUnVOSWhxb1lWRzBwdTJpQ0VkajZKd0RhMnRSNWVPc2N4STM2V2lQNVYtNGRoQk9pSFhXajVo?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": true,
+   "published": "2026-11-13",
+   "score": 28,
+   "service": "JAL",
+   "size": "",
+   "source": "TRAICY（トライシー）",
+   "starts": null,
+   "title": "JAL、国内線でブラックフライデータイムセール開催 羽田〜千歳線が11,000円など",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KVXhEQVhfQXZSeHJSVHQ3ZW5yRjg5VHNOMUQwbFlfSWtmMmhGamVzS19yQTJaaE8yM3p1TVRSQWZ0b09mU2ZteDlnR0pxV1JsWThlWVRCZw?oc=5"
   },
   {
    "also": [],
@@ -2607,12 +2713,12 @@
    "nationwide": false,
    "published": "2026-09-30",
    "score": 27,
-   "service": "楽天トラベル",
-   "size": "最大50%OFF",
+   "service": "じゃらん",
+   "size": "半額級",
    "source": "トラベル Watch",
-   "starts": null,
-   "title": "楽天トラベル、福岡県「九州ふっこう応援割」10月1日予約スタート。クーポンは4600枚限定、最大50％オフ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rWXNjbEllWFdRc3NtMmJ4TmpDaDdZM2tzUzgydEhlczRVeXdJWWZ5RWZpT1diRUFQZlZENmFYNkFMQkItSU9wazhaSW1TSmhSU1NPaEE3bVY0WXlQVTlvYXU1ZTB5eTBI?oc=5"
+   "starts": "2026-10-05",
+   "title": "旅行予約セール「じゃらんスペシャルウィーク」10月5日から。最大半額、九州ふっこう応援割との併用も一部可能",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3REFFYmh4dklHdFVvdGNoeDR6aG9hT0hrZHcxWXhlekl1OEhEX1FNLXpabm9VVF80c2Y3eExKN04tM21kQ1Eycmc1M2hCZVM1T2VIQlp2Wlp2ZlF2bFdxZk0wVW5wVmxN?oc=5"
   },
   {
    "also": [],
@@ -2622,12 +2728,12 @@
    "nationwide": false,
    "published": "2026-09-30",
    "score": 27,
-   "service": "じゃらん",
-   "size": "半額級",
+   "service": "楽天トラベル",
+   "size": "最大50%OFF",
    "source": "トラベル Watch",
-   "starts": "2026-10-05",
-   "title": "旅行予約セール「じゃらんスペシャルウィーク」10月5日から。最大半額、九州ふっこう応援割との併用も一部可能",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3REFFYmh4dklHdFVvdGNoeDR6aG9hT0hrZHcxWXhlekl1OEhEX1FNLXpabm9VVF80c2Y3eExKN04tM21kQ1Eycmc1M2hCZVM1T2VIQlp2Wlp2ZlF2bFdxZk0wVW5wVmxN?oc=5"
+   "starts": null,
+   "title": "楽天トラベル、福岡県「九州ふっこう応援割」10月1日予約スタート。クーポンは4600枚限定、最大50％オフ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rWXNjbEllWFdRc3NtMmJ4TmpDaDdZM2tzUzgydEhlczRVeXdJWWZ5RWZpT1diRUFQZlZENmFYNkFMQkItSU9wazhaSW1TSmhSU1NPaEE3bVY0WXlQVTlvYXU1ZTB5eTBI?oc=5"
   },
   {
    "also": [],
@@ -3085,6 +3191,40 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wdktIazVlUDNhb0RpTHVPdkxWOEtzUlRueFNIa20zZXo2M2dfeW16cnB1QWNVQ0JRcGhtd3dJVkEyUXI2amliRXlqS0c?oc=5"
   },
   {
+   "also": [
+    "ライブドアニュース"
+   ],
+   "ends": null,
+   "home": false,
+   "kind": "鉄道・バス",
+   "nationwide": false,
+   "published": "2026-09-27",
+   "score": 26,
+   "service": "JR東日本",
+   "size": "50%OFF",
+   "source": "ファイナンシャルフィールド",
+   "starts": null,
+   "title": "【JR東日本】新幹線が「期間限定50％オフ」に!?“東京－新函館北斗”なら「2万4000円→1万1990円」に…ただし平日しか使えない？「トクだ値スペシャル28」の割引額・利用条件とは",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11VGtnbkJ4Wl9ZUXJTS2s3R0o0RmxmWDhKRGtSSE9jNDhtYUc1b0s5ck1iaEJhYWtQbzViRm1XM19fV2xIeXl1TWVWaVBuZjd5NXFlZ29HSldQZkE?oc=5"
+  },
+  {
+   "also": [
+    "ポイ探ニュース"
+   ],
+   "ends": null,
+   "home": false,
+   "kind": "鉄道・バス",
+   "nationwide": false,
+   "published": "2026-10-02",
+   "score": 26,
+   "service": "JR東日本",
+   "size": "半額級",
+   "source": "トラベル Watch",
+   "starts": null,
+   "title": "上越・北陸新幹線が半額「新幹線eチケット（トクだ値スペシャル28）」発売。東京～金沢は片道1万4400円→7200円に",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSWRJcllhaVhfOEdMWmh4RE1JNjc2WlppOTVDVmU4T3hNbi1Tb01veHppU3BFalJ5bEZERDBmdDU4TGkzeU9wTWZGSF9DTGg1dFRIU0tfaF9NMW9wRVllMmEzZjczc2kx?oc=5"
+  },
+  {
    "also": [],
    "ends": null,
    "home": false,
@@ -3248,21 +3388,6 @@
    "starts": null,
    "title": "スプリング・ジャパン、「新しい風に乗ってTAKE OFF キャンペーン」を実施 国内線タイムセールや航空券が当たる抽選など",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KSnZhdG9yTThyTm9TSllfZmZRcHlFN0pDS1FyV2p6eE5jWm1ubFJUeEJVYlVtYW40U1JvaEVlbXZ5MUpXTGlQbVN4VEE1U0FTY2w0ZlhhRQ?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "航空券",
-   "nationwide": true,
-   "published": "2026-11-05",
-   "score": 23,
-   "service": "",
-   "size": "",
-   "source": "sky-budget スカイバジェット",
-   "starts": null,
-   "title": "ジェットスター・ジャパン、国内線を対象に片道3,690円からのセールを11月6日12時から開催",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdXN5VS1zTnhXWm92RjF0SzNOa0c1TllxWmF6d2FrWWFaQzlBUVpYQWtNTFRpWDNFendQR2VxTkVLTjR6bkFNZTZyZGxqNzR4U2luTU5SUkt3Sm5aR0ZBYmotSU5sdWV0NkFIdzB3?oc=5"
   },
   {
    "also": [],
@@ -3538,36 +3663,6 @@
    "home": false,
    "kind": "鉄道・バス",
    "nationwide": false,
-   "published": "2026-09-27",
-   "score": 21,
-   "service": "JR東日本",
-   "size": "50%OFF",
-   "source": "ライブドアニュース",
-   "starts": null,
-   "title": "【JR東日本】新幹線が「期間限定50％オフ」に!?“東京－新函館北斗”なら「2万4000円→1万1990円」に…ただし平日しか使えない？「トクだ値スペシャル28」の割引額・利用条件とは",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrdzBpREhKODBuZ0l4YVhKTjRDZUtZU2E4SmlyQ3JibVJyTFJsRWU0MFpFV2c3eF9QU2tRTXNSbkNYRWZWXzZ4akJXNjZOblhuTTBUa0NOU3Ezc3ViWnFj?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "鉄道・バス",
-   "nationwide": false,
-   "published": "2026-10-02",
-   "score": 21,
-   "service": "JR東日本",
-   "size": "半額級",
-   "source": "トラベル Watch",
-   "starts": null,
-   "title": "上越・北陸新幹線が半額「新幹線eチケット（トクだ値スペシャル28）」発売。東京～金沢は片道1万4400円→7200円に",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSWRJcllhaVhfOEdMWmh4RE1JNjc2WlppOTVDVmU4T3hNbi1Tb01veHppU3BFalJ5bEZERDBmdDU4TGkzeU9wTWZGSF9DTGg1dFRIU0tfaF9NMW9wRVllMmEzZjczc2kx?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "鉄道・バス",
-   "nationwide": false,
    "published": "2026-10-02",
    "score": 21,
    "service": "JR東日本",
@@ -3697,6 +3792,21 @@
    "starts": null,
    "title": "JALとJAC、奄美群島の世界自然遺産登録5周年で特別プロモーション 限定タイムセールやモンベルとのコラボTシャツを展開",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYl9hbU1rVlJ2MTJ3WGk3NlU0N1dxTjFPaFlsa21hcGxLX2ZramNZZ05qVDU3VUZTeGZrV3RRTFpYOXJGdWxQd3FKQktEb2FBZ0pSSi1mUXhzOTBEZkdYSm55amgwdGd5Nm1ENkVTeXAwNzBfc1RMeTExcUkxM1VMTEswbFpudEhsTFlsLTNTV25ONVAwLVdXVW1JMklwamE0N0lUdXFqZDBWVUkwY2xITnI4TXVVelpYNDNWNGdBZWw2WUxJeGJPbUUxc21xeXZzalI4eFItbTd3YmJ5aENhNA?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "航空券",
+   "nationwide": false,
+   "published": "2026-12-03",
+   "score": 18,
+   "service": "",
+   "size": "",
+   "source": "千葉テレビ放送株式会社",
+   "starts": null,
+   "title": "JALグループ、奄美群島の世界自然遺産登録5周年でタイムセール 12月9日・10日",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MWXdyYjJzbkcwZ1RYNFhFSk5GaTZ6Nno4N1hSYm1rX1BScHpJNHhvcnc3cDlwZlpCVHg4OXdMem9GUG01LXVEdUFDbXh4ZUt3SXFSSlZoNXhZbm9WSzZJ?oc=5"
   },
   {
    "also": [],
@@ -4013,6 +4123,21 @@
    "starts": "2026-10-01",
    "title": "さとふる、旅行に使えるお礼品「じゃらんふるさと納税クーポン」を10月1日開始！ 565自治体が対象",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94bnhPckdScVpURm10OWJrdnFYbXhmU2Q0aFVZbWx1U2pST2pZZWFBaEZKNDdVazlXdUdKOGVfaHFmMmJpc2lyYmphMTlMRWlDRUxMZjdmMlRrRFZjNmZfdmJ2QndDQVo3eWc?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-10-05",
+   "score": 17,
+   "service": "JTB",
+   "size": "",
+   "source": "ライブドアニュース",
+   "starts": null,
+   "title": "JTB、「九州ふっこう応援割」を10月5日正午販売開始 宮崎県対象 (2026年10月5日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WkU0M3hWT3ZvVU9UNXMtcldtT2I3Wkc1NThRNE5yLTBncXBEWnhEYnBoQmxRUDItdTZiTmhWd3FNMS1NYXpaTmpWNHEtTTdHTlNyazZRWnh4b1h1ZEE?oc=5"
   },
   {
    "also": [],
@@ -4660,10 +4785,13 @@
   "https://airstair.jp/yahoo-travel-timesale/",
   "https://airstair.jp/yahoo-travel/",
   "https://airstair.jp/year-end-new/",
-  "https://www.traicy.com/posts/20261217396794/",
+  "https://sky-budget.com/2026/12/18/jetstar-japan-sale-dec2026-2/",
   "https://www.traicy.com/posts/20261217397146/",
   "https://www.traicy.com/posts/20261217397160/",
-  "https://www.traicy.com/posts/20261217397229/"
+  "https://www.traicy.com/posts/20261217397229/",
+  "https://www.traicy.com/posts/20261218396176/",
+  "https://www.traicy.com/posts/20261218396213/",
+  "https://www.traicy.com/posts/20261218397272/"
  ],
  "running": [
   {
@@ -4769,10 +4897,10 @@
  ],
  "stats": {
   "articles": 1436,
-  "deals": 295,
+  "deals": 303,
   "failed": 2,
   "fetched": 19,
-  "images": 23
+  "images": 26
  },
- "updated": "2026-12-18 06:44"
+ "updated": "2026-12-18 12:45"
 }
