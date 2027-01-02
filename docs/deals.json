@@ -116,6 +116,21 @@
   {
    "also": [],
    "ends": null,
+   "home": true,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-31",
+   "score": 72,
+   "service": "",
+   "size": "",
+   "source": "トラベラーズナビ",
+   "starts": null,
+   "title": "青森県の宿泊割引クーポン・旅行支援情報まとめ｜GoToトラベルや青森県おでかけキャンペーンなど観光支援策一覧",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSUxWcjhQWVJaX2ZzOEQwTHJEV3F2QmZWMGxpQnhFZGJlbFJ3eVg0STZUSkJaUVVuNXBXaTJfOE0zQTZRc2VHWFVGa2VtcjdlVnhIQnFUT21JeTg?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
    "home": false,
    "kind": "宿",
    "nationwide": false,
@@ -351,6 +366,21 @@
   },
   {
    "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-12-31",
+   "score": 57,
+   "service": "楽天トラベル",
+   "size": "",
+   "source": "Howl.Link",
+   "starts": null,
+   "title": "【ふるさと納税】群馬県の対象施設で使える楽天トラベルクーポン 寄付額50,000円｜群馬 群馬県 温泉 ホテル 旅館 草津 伊香保 水上 四万 老神 万座 旅行券 宿泊券 旅行 クーポン 宿泊 トラベル 観光",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZVjd1dVpZY3hQZXRrQkdsRjFJRWtQXzZDcktBZFdzV1BaRG9BWGpEYi13dS1pa2pGOFFv?oc=5"
+  },
+  {
+   "also": [],
    "ends": "2027-03-22",
    "home": true,
    "kind": "宿",
@@ -487,6 +517,23 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIdmloREd5eWRQNnlHN1dGY1F5TUNmYUNKTlE4NDNqNm43cU1GdjR6b0M0eEpUM0g4bVB1R0U4aUxVajhwb2Y0b3lYbUN1ZmY0UUZTV0dJb19HYVBRNDRMcjl2V3BtZFF4?oc=5"
   },
   {
+   "also": [
+    "千葉テレビ放送株式会社"
+   ],
+   "ends": null,
+   "home": true,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-09-29",
+   "score": 47,
+   "service": "",
+   "size": "最大12,000円",
+   "source": "TRAICY（トライシー）",
+   "starts": "2027-10-01",
+   "title": "秋田県、宿泊最大12,000円割引「得旅キャンペーン」第2弾を10月1日開始",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uU05POXV4UUkxbVdQaXlzTnp1bDlhM1JTeUZSeXR2N2ZaWlhFSk9VU0laOW44dUh0OVVLSkhfSFZocGNRckVFeFM3V3Vla3gtTk15QUZRZw?oc=5"
+  },
+  {
    "also": [],
    "ends": null,
    "home": true,
@@ -614,21 +661,6 @@
    "starts": null,
    "title": "「楽天トラベル スーパーSALE」、今夜8時から 国内宿泊は最大35％割引",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRbGxWUFB5d3hUXzZ6dHFTNnF4YWNuUVJfcEF4QkxWQXgwU1F3NTd1SXlLQlMzWUFvOFZJaHBCLWhqT2Y5NHBMQ1h3VUtfbTRkZFBueW9yTQ?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": true,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-09-29",
-   "score": 42,
-   "service": "",
-   "size": "最大12,000円",
-   "source": "TRAICY（トライシー）",
-   "starts": "2027-10-01",
-   "title": "秋田県、宿泊最大12,000円割引「得旅キャンペーン」第2弾を10月1日開始",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uU05POXV4UUkxbVdQaXlzTnp1bDlhM1JTeUZSeXR2N2ZaWlhFSk9VU0laOW44dUh0OVVLSkhfSFZocGNRckVFeFM3V3Vla3gtTk15QUZRZw?oc=5"
   },
   {
    "also": [],
@@ -783,7 +815,8 @@
   },
   {
    "also": [
-    "ライブドアニュース"
+    "ライブドアニュース",
+    "Ameba News [アメーバニュース]"
    ],
    "ends": null,
    "home": false,
@@ -1175,21 +1208,6 @@
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-12-10",
-   "score": 37,
-   "service": "一休.com",
-   "size": "最大10%OFF",
-   "source": "トラベラーズナビ",
-   "starts": null,
-   "title": "ヤフートラベルと一休「九州ふっこう応援割まとめ」熊本県2弾12月10日正午予約開始、カード決済で最大10%の上乗せ割引",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aRDZsSVhxdkF1dGtjd0RvTGRqaHlSWHpVVGlCckRHd3JmXzJZLUg2Vk0tRXZWOVNLejBwMTRhSzFzbE1RRHdvY2U5LWNLSVNTeHFtTWRXQzNka2xNZnlNcUdMSQ?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
    "published": "2026-12-14",
    "score": 37,
    "service": "楽天トラベル",
@@ -1454,18 +1472,18 @@
   },
   {
    "also": [
-    "PR TIMES",
+    "トラベル Watch",
     "CoRRiENTE"
    ],
    "ends": null,
    "home": false,
    "kind": "宿",
    "nationwide": false,
-   "published": "2026-11-17",
+   "published": "2026-11-16",
    "score": 32,
    "service": "Yahoo!トラベル",
    "size": "最大10%OFF",
-   "source": "トラベル Watch",
+   "source": "PR TIMES",
    "starts": null,
    "title": "Yahoo!トラベル、航空券＋宿泊がお得な「ヤフーパック ブラックフライデー」。JAL/ANA便クーポン、PayPayポイント最大10％付与など",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rcEN5VHllbGlZUldrVUZYY0F0UEhDSjJGNDBKcHFVNUJtTHgwczlhREV5WFRoWHo0bWlRT1VFclZ2bE9Iblg5eWswVXVJN1FqbzVSYnI4LTBHMW5FZUZqanhkbnIzTV9Q?oc=5"
@@ -1484,21 +1502,6 @@
    "starts": null,
    "title": "秋田県「得旅キャンペーン」第2弾を記念した特別企画～当ホテルだけの、県産ブランド牛2種を贅沢に食べ比べ！～「鉄板焼きペアコース付き宿泊プラン」を販売中 | ANAクラウンプラザホテル秋田のプレスリリース",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ob0dpdTY2SWFHRWtqQXoweEUxTTYxazBWY3lTZjJucGlidlVvck9Bd1dTOU1IT19tZlc3WXQ3X0JFM0tPSGdfVmdNY3E3SWVWek12b1JtRmZJR2NjbGhZU0FDaGNvbXVhcGNn?oc=5"
-  },
-  {
-   "also": [],
-   "ends": "2027-02-27",
-   "home": true,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-11-25",
-   "score": 32,
-   "service": "",
-   "size": "",
-   "source": "遊都総研",
-   "starts": null,
-   "title": "【ＰＲ記事】 ANAクラウンプラザホテル秋田、秋田県「得旅キャンペーン」第2弾に合わせ、県産ブランド牛2種食べ比べプランなどオリジナル宿泊プランを2027年2月27日まで提供 秋田県秋田市",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZSTRBdjFsdzBEaTMybERoOWhMTm1oSm9HSjdRVFNGYXoyelZLSjllV0c1eGdFZUpEenU3a3ljUGFSTlpvZ1VjbnVmczg5LXVwQWFXOTNsRzBRU2MxNVE?oc=5"
   },
   {
    "also": [],
@@ -2520,21 +2523,6 @@
    "score": 27,
    "service": "日本旅行",
    "size": "",
-   "source": "TRAICY（トライシー）",
-   "starts": null,
-   "title": "日本旅行、「九州ふっこう応援割」を12月9日午後2時販売開始 熊本県第2弾対象",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoQkVHME8zTVRtX0tSNUNvcXJNWkx3WVVEbHk0OG9RbHNkd1R2WjE1UVpYOERyWkZ4OFJfc0Y2RUtFZWVQRWVCbkMwQm9kVmdwNEVQQjB5WQ?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "宿",
-   "nationwide": false,
-   "published": "2026-12-09",
-   "score": 27,
-   "service": "日本旅行",
-   "size": "",
    "source": "トラベラーズナビ",
    "starts": null,
    "title": "日本旅行の九州ふっこう応援割まとめ、12月9日熊本第2弾予約開始｜予約方法・予約開始日",
@@ -2693,21 +2681,6 @@
    "starts": null,
    "title": "JAL国内線タイムセールを10/6開催。年末年始も対象、羽田～伊丹9,460円から",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zaWdPb0RRTkpkU0MwWVBQNnl5SFJDS1FRUlBiT0tDOEFBRW50VWZOU0JOUmVrQ3prazhvRHlOTDNUMEhLdHVZdTlwNGxIa3I3TjN0b0p3?oc=5"
-  },
-  {
-   "also": [],
-   "ends": null,
-   "home": false,
-   "kind": "航空券",
-   "nationwide": true,
-   "published": "2026-10-09",
-   "score": 23,
-   "service": "",
-   "size": "",
-   "source": "ほんみや宮崎",
-   "starts": null,
-   "title": "【一般販売は今日だけ！】JAL国内線タイムセール10月7日限定｜年末年始も対象",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0V3UDh0U21NNHVDdWZnZU50X2NHWXFjM3JMcHVDRVZyT2VtY2ZjVlVQQVRZWENTWXJ5QzFfWTF1bndwSkRsdE12ZUtBYng4T1RTc3QtX1A0OW5LblhrUWNjdEc3cGd2UERERnlQeUI1dG9VczVIbmpBMDZpaEtSZ1ZHbVZ1VVZJMzV6VEZn?oc=5"
   },
   {
    "also": [],
@@ -3236,8 +3209,8 @@
    "size": "50%OFF",
    "source": "オリコンニュース",
    "starts": null,
-   "title": "【もうすぐ発売開始】10月&12月に新幹線や特急列車が平日限定で50%オフに JR東日本が“お得”なきっぷを限定発売 東京・新函館北斗間は片道1万1990円に",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSaFhTNGhZalVNQVBBNHhVQmZaQ3huWm1TUlc0WEFoUndSN1Nqb2FucGpuY2tOcEx6c2xHSmRjYkVfRnVMV19uYjdyLTlIUVJocU1pSWhB?oc=5"
+   "title": "画像・写真 | 【もうすぐ発売開始】10月＆12月に新幹線や特急列車が平日限定で50％オフに JR東日本が“お得”なきっぷを限定発売 東京・新函館北斗間は片道1万1990円に 2枚目",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Vdm1mS0dROWhMQzhDMWZabl90ZXVxWVNZVHk0T2FJTU53dHlLa1NvM2J2NEFrLVFieGNTWXl6NFltZ3pGc3BRcGh1MXIxWXR5c2x6Q1RlTGFPUQ?oc=5"
   },
   {
    "also": [],
@@ -3633,6 +3606,21 @@
    "starts": "2027-10-01",
    "title": "さとふる、旅行に使えるお礼品「じゃらんふるさと納税クーポン」を10月1日開始！ 565自治体が対象",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94bnhPckdScVpURm10OWJrdnFYbXhmU2Q0aFVZbWx1U2pST2pZZWFBaEZKNDdVazlXdUdKOGVfaHFmMmJpc2lyYmphMTlMRWlDRUxMZjdmMlRrRFZjNmZfdmJ2QndDQVo3eWc?oc=5"
+  },
+  {
+   "also": [],
+   "ends": null,
+   "home": false,
+   "kind": "宿",
+   "nationwide": false,
+   "published": "2026-10-06",
+   "score": 17,
+   "service": "日本旅行",
+   "size": "",
+   "source": "TRAICY（トライシー）",
+   "starts": null,
+   "title": "日本旅行、「九州ふっこう応援割」を10月6日午後2時販売開始 熊本県対象",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBobUN3ZC1kSGo1Yk9jeXZYNEFsQ1NUM0ZNeTlsR1ZBRm51SHo0UGg4TDJieDlCOWFjU2l6dXZMWWNUclNNOGdtcEpLdHdCSVJwN2ZUSjN5UQ?oc=5"
   },
   {
    "also": [],
@@ -4411,11 +4399,11 @@
   }
  ],
  "stats": {
-  "articles": 1430,
-  "deals": 272,
+  "articles": 1426,
+  "deals": 271,
   "failed": 2,
   "fetched": 19,
   "images": 21
  },
- "updated": "2027-01-02 08:12"
+ "updated": "2027-01-02 13:40"
 }
